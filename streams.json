@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:40:25.119Z",
+  "updatedAt": "2026-12-16T16:49:21.951Z",
   "note": "由 scripts/refresh-streams.mjs 自動產生，請勿手改。頻道清單在該腳本的 SOURCES。",
   "streams": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "handle": "NBCNews",
-      "ref": "WIADwJfzc90",
+      "ref": "YW-ZH8IGBt8",
       "host": "NBC News",
       "title": "美國每日焦點新聞直播",
       "tag": "新聞",
@@ -67,7 +67,7 @@
     },
     {
       "handle": "NASA",
-      "ref": "zY-ep8L9KGQ",
+      "ref": "1NnJYU17ulc",
       "host": "NASA",
       "title": "太空任務與地球實況畫面",
       "tag": "知識",
