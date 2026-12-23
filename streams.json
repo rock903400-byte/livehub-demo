@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:39:32.329Z",
+  "updatedAt": "2026-12-23T05:11:51.421Z",
   "note": "由 scripts/refresh-streams.mjs 自動產生，請勿手改。頻道清單在該腳本的 SOURCES。",
   "streams": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "handle": "NBCNews",
-      "ref": "k0GEj6r44RI",
+      "ref": "wlAikcwiWX4",
       "host": "NBC News",
       "title": "美國每日焦點新聞直播",
       "tag": "新聞",
